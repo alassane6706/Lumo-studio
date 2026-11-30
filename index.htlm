@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio d'Alassane Ndiaye — Créatif digital, développeur web et designer au Sénégal : identité visuelle, sites web, communication digitale et audiovisuel.">
+    <title>Portfolio | Créatif &amp; Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <a href="#accueil" class="logo">PORT<span>FOLIO.</span></a>
+
+        <nav class="nav" id="nav" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact" class="contact-btn">Me contacter ↗</a>
+        </nav>
+
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+            <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="4" x2="20" y1="6" y2="6" class="line-top"/>
+                <line x1="4" x2="20" y1="12" y2="12" class="line-mid"/>
+                <line x1="4" x2="20" y1="18" y2="18" class="line-bot"/>
+            </svg>
+        </button>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <p class="badge">● DISPONIBLE POUR DES PROJETS</p>
+
+            <h1>
+                JE CRÉE.<br>
+                <span>JE CONÇOIS.</span><br>
+                J'INNOVE.
+            </h1>
+
+            <p class="hero-description">
+                Créatif digital passionné par le design,
+                le web et la communication.
+                Je transforme les idées en expériences visuelles.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projets" class="primary-btn">Découvrir mes projets ↗</a>
+                <a href="#apropos" class="secondary-btn">En savoir plus</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="portrait1">
+                <img src="images/portrait1.jpg" alt="Portrait de créatif digital">
+            </div>
+            <div class="portrait-tag">
+                <span class="tag-dot"></span>
+                Créatif &amp; Digital
+            </div>
+            <div class="visual-number">01</div>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section">
+        <p class="section-label">01 / À PROPOS</p>
+        <h2>Les idées prennent vie<br>à travers <span>la créativité.</span></h2>
+        <p class="about-text">
+            Créatif digital, développeur web et designer basé au Sénégal,
+            j'accompagne les marques, restaurants et entrepreneurs dans la création
+            d'identités visuelles, de sites web sur mesure et de contenus multimédias
+            modernes, utiles et marquants.
+        </p>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section">
+        <p class="section-label">02 / MES COMPÉTENCES</p>
+        <h2>Ce que je <span>sais faire.</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span>01</span>
+                <h3>Graphisme</h3>
+                <p>Logos, affiches, identité visuelle et supports print (Photoshop, Illustrator, Canva).</p>
+            </div>
+
+            <div class="skill-card">
+                <span>02</span>
+                <h3>Développement web</h3>
+                <p>Sites web responsives et dynamiques avec HTML, CSS, JavaScript, PHP et MySQL.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>03</span>
+                <h3>Communication digitale</h3>
+                <p>Création de contenus, gestion des réseaux sociaux et stratégie de visibilité.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>04</span>
+                <h3>Audiovisuel</h3>
+                <p>Montage vidéo, réalisation et formats courts pour le web et les réseaux sociaux.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+        <p class="section-label">03 / MES RÉALISATIONS</p>
+        <h2>Des idées qui deviennent <span>réalité.</span></h2>
+
+        <div class="project-filters" role="group" aria-label="Filtrer les projets">
+            <button type="button" class="filter-btn active" data-filter="all">Tout</button>
+            <button type="button" class="filter-btn" data-filter="web">Développement web</button>
+            <button type="button" class="filter-btn" data-filter="design">Graphisme</button>
+            <button type="button" class="filter-btn" data-filter="communication">Communication digitale</button>
+            <button type="button" class="filter-btn" data-filter="audiovisuel">Audiovisuel</button>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card" data-category="web"
+                data-title="Les Délices de Salma"
+                data-role="Design &amp; Développement web"
+                data-year="2026"
+                data-description="Conception et développement d'un site web de restauration et pâtisserie avec catalogue de produits, gestion des commandes et tableau d'administration."
+                data-image="images/salma.jpg"
+                data-tools="HTML, CSS, JavaScript, PHP, MySQL"
+                data-action-label="Demander un site similaire ↗"
+                data-action-url="#contact">
+
+                <div class="project-image">
+                    <img src="images/salma.jpg" alt="Aperçu du site web Les Délices de Salma">
+                    <span class="project-overlay">Voir le projet ↗</span>
+                </div>
+                <div class="project-info">
+                    <span>WEB DESIGN · DÉVELOPPEMENT</span>
+                    <h3>Les Délices de Salma ↗</h3>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="design"
+                data-title="Affiches &amp; Supports Graphiques"
+                data-role="Graphisme &amp; Mise en page"
+                data-year="2026"
+                data-description="Réalisation d'affiches promotionnelles, visuels de communication et déclinaisons graphiques adaptées aux réseaux sociaux et à l'impression."
+                data-image="images/graphisme.jpg"
+                data-tools="Adobe Photoshop, Adobe Illustrator, Canva"
+                data-action-label="Commander des visuels ↗"
+                data-action-url="#contact">
+
+                <div class="project-image">
+                    <img src="images/graphisme.jpg" alt="Aperçu d'affiches et supports graphiques">
+                    <span class="project-overlay">Voir le projet ↗</span>
+                </div>
+                <div class="project-info">
+                    <span>GRAPHISME · AFFICHES</span>
+                    <h3>Affiches &amp; Supports Graphiques ↗</h3>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="design"
+                data-title="Identité visuelle — Les Délices de Salma"
+                data-role="Direction artistique &amp; Branding"
+                data-year="2026"
+                data-description="Création d'une identité visuelle gourmande, chaleureuse et moderne pour une marque de restauration et pâtisserie, articulée autour de l'orange et du blanc crème."
+                data-image="images/salma(2).png"
+                data-tools="Branding, Logo, Palette couleurs, Communication visuelle"
+                data-action-label="Créer une identité de marque ↗"
+                data-action-url="#contact">
+
+                <div class="project-image">
+                    <img src="images/salma(2).png" alt="Identité visuelle de la marque Les Délices de Salma">
+                    <span class="project-overlay">Voir le projet ↗</span>
+                </div>
+                <div class="project-info">
+                    <span>BRANDING · IDENTITÉ VISUELLE</span>
+                    <h3>Les Délices de Salma — Branding ↗</h3>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="design"
+                data-title="Lumo Studio"
+                data-role="Identité visuelle &amp; Positionnement"
+                data-year="2026"
+                data-description="Identité visuelle d'un studio créatif pluridisciplinaire dédié au multimédia, au web et à la communication digitale."
+                data-image="images/lumo.jpg"
+                data-tools="Branding, Identité visuelle, Direction artistique"
+                data-action-label="Échanger sur ce projet ↗"
+                data-action-url="#contact">
+
+                <div class="project-image">
+                    <img src="images/lumo.jpg" alt="Identité visuelle du projet Lumo Studio">
+                    <span class="project-overlay">Voir le projet ↗</span>
+                </div>
+                <div class="project-info">
+                    <span>IDENTITÉ VISUELLE · BRANDING</span>
+                    <h3>Lumo Studio ↗</h3>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- FENÊTRE DÉTAILS -->
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 6 6 18"/>
+                    <path d="m6 6 12 12"/>
+                </svg>
+            </button>
+
+            <img id="modal-image" src="" alt="Présentation du projet">
+            <p class="section-label">DÉTAILS DU PROJET</p>
+            <h2 id="modal-title"></h2>
+
+            <div class="modal-meta">
+                <span id="modal-role"></span>
+                <span id="modal-year"></span>
+            </div>
+
+            <p id="modal-description"></p>
+            <p class="modal-tools" id="modal-tools"></p>
+
+            <div class="modal-actions" id="modal-actions">
+                <a id="modal-action-link" href="#contact" class="primary-btn">Discuter d'un projet similaire ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <p class="section-label">04 / CONTACT</p>
+
+        <h2>Un projet en tête ?<br>
+            <span>Construisons-le ensemble.</span>
+        </h2>
+
+        <p class="contact-description">
+            Tu as une idée, un projet ou une collaboration en tête ?
+            Je serais ravi d'en discuter avec toi.
+        </p>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Entrons en contact.</h3>
+
+                <div class="contact-email-row">
+                    <a href="mailto:nalassane650@gmail.com" class="contact-item" id="email-link">
+                        <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="16" x="2" y="4" rx="2"/>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                        </svg>
+                        <span id="email-text">nalassane650@gmail.com</span>
+                    </a>
+
+                    <button type="button" class="copy-email-btn" id="copy-email-btn" aria-label="Copier l'adresse e-mail">
+                        Copier
+                    </button>
+                </div>
+
+                <a href="https://wa.me/221784339910" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>Me contacter sur WhatsApp</span>
+                </a>
+
+                <p class="contact-item">
+                    <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Sénégal</span>
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/alassane9706/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                    <a href="https://www.tiktok.com/@alassane9706" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+                    <a href="https://www.snapchat.com/@alassane_9706" target="_blank" rel="noopener noreferrer">Snapchat ↗</a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <input type="text" id="nom" name="nom" placeholder="Ton nom" required>
+
+                <input type="email" id="email" name="email" placeholder="Ton adresse email" required>
+
+                <input type="text" id="sujet" name="sujet" placeholder="Sujet du message" required>
+
+                <textarea id="message" name="message" placeholder="Décris ton projet..." rows="5" required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Envoyer mon message ↗
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- BOUTON ACCÈS ADMIN DISCRET -->
+    <div class="admin-trigger-wrap">
+        <button type="button" class="admin-trigger-btn" id="open-admin-btn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+            </svg>
+            <span>Mode Admin</span>
+        </button>
+    </div>
+
+    <!-- PANNEAU ADMINISTRATEUR -->
+    <aside class="admin-panel" id="admin-panel" aria-label="Administration des projets" hidden>
+        <div class="admin-panel-header">
+            <div>
+                <p class="section-label">ADMINISTRATION</p>
+                <h3>Gérer les projets</h3>
+            </div>
+            <button type="button" class="modal-close" id="close-admin-btn" aria-label="Fermer le panneau admin">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 6 6 18"/>
+                    <path d="m6 6 12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- ÉCRAN DE VERROUILLAGE PAR MOT DE PASSE -->
+        <div class="admin-lock-box" id="admin-lock-box">
+            <div class="admin-lock-title-row">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+                <h4>Accès protégé</h4>
+            </div>
+            <p class="admin-lock-desc">Saisis le mot de passe administrateur pour ajouter, supprimer ou exporter tes projets.</p>
+            <form class="admin-auth-form" id="admin-auth-form">
+                <label for="admin-password-input">Mot de passe</label>
+                <input type="password" id="admin-password-input" placeholder="Mot de passe admin" autocomplete="current-password" required>
+                <button type="submit" class="primary-btn admin-submit-btn">Déverrouiller</button>
+                <p class="admin-auth-error" id="admin-auth-error" role="alert" hidden>Mot de passe incorrect.</p>
+            </form>
+        </div>
+
+        <!-- CONTENU ADMIN DÉVERROUILLÉ -->
+        <div class="admin-unlocked-content" id="admin-unlocked-content" hidden>
+            <div class="admin-top-actions">
+                <button type="button" class="admin-secondary-action" id="export-json-btn">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" x2="12" y1="15" y2="3"/>
+                    </svg>
+                    <span>Exporter JSON</span>
+                </button>
+                <button type="button" class="admin-secondary-action" id="lock-admin-btn">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <span>Verrouiller</span>
+                </button>
+            </div>
+
+            <form class="admin-form" id="admin-project-form">
+                <h4>Ajouter un projet</h4>
+
+                <label for="admin-title">Titre du projet *</label>
+                <input type="text" id="admin-title" name="title" placeholder="Ex. Application SunuScore" required>
+
+                <label for="admin-category">Catégorie *</label>
+                <select id="admin-category" name="category" required>
+                    <option value="web">Développement web</option>
+                    <option value="design">Graphisme</option>
+                    <option value="communication">Communication digitale</option>
+                    <option value="audiovisuel">Audiovisuel</option>
+                </select>
+
+                <label for="admin-badge">Sous-titre / Badge</label>
+                <input type="text" id="admin-badge" name="badge" placeholder="Ex. WEB · APPLICATION">
+
+                <label for="admin-role">Rôle</label>
+                <input type="text" id="admin-role" name="role" placeholder="Ex. Développement &amp; UI">
+
+                <label for="admin-year">Année</label>
+                <input type="text" id="admin-year" name="year" value="2026" placeholder="2026">
+
+                <label for="admin-image-file">Image du projet *</label>
+                <div class="admin-file-picker">
+                    <input type="file" id="admin-image-file" accept="image/*" class="admin-file-input" required>
+                    <button type="button" class="admin-secondary-action admin-file-trigger" id="admin-choose-file-btn">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" x2="12" y1="3" y2="15"/>
+                        </svg>
+                        <span>Choisir une image</span>
+                    </button>
+                    <div class="admin-file-meta-row">
+                        <img id="admin-image-preview" src="" alt="Aperçu du fichier choisi" class="admin-image-preview" hidden>
+                        <span class="admin-file-name" id="admin-file-name">Aucun fichier sélectionné</span>
+                    </div>
+                </div>
+
+                <label for="admin-tools">Outils utilisés</label>
+                <input type="text" id="admin-tools" name="tools" placeholder="Ex. HTML, CSS, JavaScript, PHP">
+
+                <label for="admin-description">Description *</label>
+                <textarea id="admin-description" name="description" rows="3" placeholder="Décris brièvement le projet..." required></textarea>
+
+                <button type="submit" class="primary-btn admin-submit-btn">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 5v14"/>
+                        <path d="M5 12h14"/>
+                    </svg>
+                    <span>Ajouter le projet</span>
+                </button>
+            </form>
+
+            <div class="admin-list-section">
+                <div class="admin-list-header">
+                    <h4>Projets actuels</h4>
+                    <button type="button" class="admin-reset-btn" id="reset-projects-btn">
+                        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                            <path d="M3 3v5h5"/>
+                        </svg>
+                        <span>Réinitialiser</span>
+                    </button>
+                </div>
+                <div class="admin-projects-list" id="admin-projects-list"></div>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <p>© 2026 — Portfolio personnel</p>
+        <p>Design &amp; Création digitale</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
